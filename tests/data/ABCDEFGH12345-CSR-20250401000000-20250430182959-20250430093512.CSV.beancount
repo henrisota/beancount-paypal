@@ -1,0 +1,17 @@
+;; Account: Assets:PayPal
+;; Date: 2025-04-30
+;; Name: paypal-from-2025-04-01-until-182959.csv
+
+2025-04-07 ! "Erika Mustermann" "General Payment"
+  time: "11:20:45"
+  paypal-id: "TEST0000000000003"
+  counterparty-email: "erika@example.com"
+  Assets:PayPal  42.10 EUR
+
+2025-04-22 ! "Shop GmbH" "General Payment"
+  time: "15:58:31"
+  paypal-id: "TEST0000000000004"
+  counterparty-email: "shop@example.com"
+  Assets:PayPal  -5.60 EUR
+
+2025-04-23 balance Assets:PayPal                                   36.50 EUR

@@ -1,0 +1,29 @@
+;; Account: Assets:PayPal
+;; Date: 2025-05-31
+;; Name: paypal-from-2025-05-01.csv
+
+2025-05-06 ! "Shop GmbH" "General Payment"
+  time: "10:11:12"
+  paypal-id: "TEST0000000000005"
+  counterparty-email: "shop@example.com"
+  Assets:PayPal  -12.34 EUR
+
+2025-05-06 ! "General Card Deposit"
+  time: "10:11:12"
+  paypal-id: "TEST0000000000006"
+  paypal-reference: "TEST0000000000005"
+  Assets:PayPal  12.34 EUR
+
+2025-05-19 ! "Shop GmbH" "General Payment"
+  time: "16:45:03"
+  paypal-id: "TEST0000000000007"
+  counterparty-email: "shop@example.com"
+  Assets:PayPal  -56.78 EUR
+
+2025-05-19 ! "General Card Deposit"
+  time: "16:45:03"
+  paypal-id: "TEST0000000000008"
+  paypal-reference: "TEST0000000000007"
+  Assets:PayPal  56.78 EUR
+
+2025-05-20 balance Assets:PayPal                                   0.00 EUR

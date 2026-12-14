@@ -1,0 +1,5 @@
+﻿"Date","Time","Time Zone","Description","Currency","Gross","Fee","Net","Balance","Transaction ID","From Email Address","Name","Bank Name","Bank Account","Shipping and Handling Amount","Sales Tax","Invoice ID","Reference Txn ID"
+"06.05.2025","10:11:12","Europe/Berlin","General Payment","EUR","-12.34","0.00","-12.34","-12.34","TEST0000000000005","shop@example.com","Shop GmbH","","","0.00","0.00","",""
+"06.05.2025","10:11:12","Europe/Berlin","General Card Deposit","EUR","12.34","0.00","12.34","0.00","TEST0000000000006","","","","","0.00","0.00","","TEST0000000000005"
+"19.05.2025","16:45:03","Europe/Berlin","General Payment","EUR","-56.78","0.00","-56.78","-56.78","TEST0000000000007","shop@example.com","Shop GmbH","","","0.00","0.00","",""
+"19.05.2025","16:45:03","Europe/Berlin","General Card Deposit","EUR","56.78","0.00","56.78","0.00","TEST0000000000008","","","","","0.00","0.00","","TEST0000000000007"
