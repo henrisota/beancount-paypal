@@ -8,6 +8,8 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-14
+
 ### Added
 
 - `StatementImporter` for PayPal's "Statements - monthly and custom" CSV
@@ -16,4 +18,5 @@ and this project adheres to
   decimal mark of the account's country, and can book fees to their own
   account and skip payments a card or bank deposit funds in full.
 
-[Unreleased]: https://github.com/henrisota/beancount-paypal/commits/main
+[Unreleased]: https://github.com/henrisota/beancount-paypal/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/henrisota/beancount-paypal/releases/tag/v0.1.0
